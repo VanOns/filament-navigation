@@ -2,7 +2,7 @@
     "private": true,
     "devDependencies": {
         "@tailwindcss/postcss": "^4.3.5",
-        "autoprefixer": "^10.7.0",
+        "autoprefixer": "^10.7.1",
         "laravel-mix": "^6.0.49",
         "postcss": "^8.5.34",
         "sortablejs": "^1.15.7",
